@@ -1,0 +1,42 @@
+<svg width="1440" height="1440" viewBox="0 0 1440 1440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F1ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E2D9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9CB5A8;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#7A9B8E;stop-opacity:0.08" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#B89968;stop-opacity:0.06" />
+      <stop offset="100%" style="stop-color:#D4B896;stop-opacity:0.12" />
+    </linearGradient>
+    <linearGradient id="grad4" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8D5CE;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#A8BFB5;stop-opacity:0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base gradient background -->
+  <rect width="1440" height="1440" fill="url(#grad1)"/>
+
+  <!-- Organic flowing shapes - very subtle -->
+  <ellipse cx="200" cy="300" rx="320" ry="280" fill="url(#grad2)" opacity="0.4"/>
+  <ellipse cx="1100" cy="200" rx="280" ry="320" fill="url(#grad3)" opacity="0.5"/>
+  <ellipse cx="800" cy="700" rx="400" ry="350" fill="url(#grad4)" opacity="0.3"/>
+  <ellipse cx="300" cy="1000" rx="350" ry="300" fill="url(#grad2)" opacity="0.35"/>
+  <ellipse cx="1200" cy="900" rx="300" ry="280" fill="url(#grad3)" opacity="0.4"/>
+
+  <!-- Soft circular accents -->
+  <circle cx="600" cy="150" r="120" fill="url(#grad4)" opacity="0.25"/>
+  <circle cx="1300" cy="600" r="140" fill="url(#grad2)" opacity="0.3"/>
+  <circle cx="100" cy="700" r="100" fill="url(#grad3)" opacity="0.28"/>
+  <circle cx="900" cy="1200" r="160" fill="url(#grad4)" opacity="0.32"/>
+
+  <!-- Gentle wave-like organic paths -->
+  <path d="M 0 400 Q 200 350 400 400 T 800 400 T 1200 400 T 1440 400 L 1440 500 Q 1240 450 1040 500 T 640 500 T 240 500 T 0 500 Z"
+        fill="url(#grad2)" opacity="0.2"/>
+  <path d="M 0 900 Q 240 850 480 900 T 960 900 T 1440 900 L 1440 1000 Q 1200 950 960 1000 T 480 1000 T 0 1000 Z"
+        fill="url(#grad3)" opacity="0.18"/>
+</svg>
